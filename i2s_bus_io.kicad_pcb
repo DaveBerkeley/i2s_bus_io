@@ -767,6 +767,7 @@
 		(property "Value" "Conn_01x04_Pin"
 			(at 0 10 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "b29397c9-ce05-4e70-9e71-850138c015f0")
 			(effects
 				(font
